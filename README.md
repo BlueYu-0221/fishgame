@@ -1,6 +1,13 @@
 # fishgame
-JS版捕鱼达人
-http://121.199.36.228:9999/fish/
 
-1. 直接打开index.html文件即可运行
-2. 通过鼠标在画布上移动来转动大炮，通过点击朝小鱼开火，进而获取分值。
+A fishing arcade game built with **vanilla JavaScript** and **HTML5 Canvas** — no frameworks, no libraries, just pure native web technology.
+
+[live demo](https://BlueYu-0221.github.io/fishgame/)
+
+## How to run
+
+Simply open `index.html` in your browser — no build tools or server required.
+
+## How to play
+
+Move your mouse across the canvas to aim the cannon, then click to fire at the fish and score points.
